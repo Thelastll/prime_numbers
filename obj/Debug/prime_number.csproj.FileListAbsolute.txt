@@ -1,0 +1,15 @@
+C:\Users\user\source\repos\prime_number\obj\Debug\prime_number.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\prime_number\obj\Debug\prime_number.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\prime_number\bin\Debug\prime_number.exe.config
+C:\Users\user\source\repos\prime_number\bin\Debug\prime_number.exe
+C:\Users\user\source\repos\prime_number\bin\Debug\prime_number.pdb
+C:\Users\user\source\repos\prime_number\obj\Debug\prime_number.exe
+C:\Users\user\source\repos\prime_number\obj\Debug\prime_number.pdb
+C:\Users\user\source\repos\C#\prime_numbers\bin\Debug\prime_number.exe.config
+C:\Users\user\source\repos\C#\prime_numbers\bin\Debug\prime_number.exe
+C:\Users\user\source\repos\C#\prime_numbers\bin\Debug\prime_number.pdb
+C:\Users\user\source\repos\C#\prime_numbers\obj\Debug\prime_number.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\C#\prime_numbers\obj\Debug\prime_number.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\C#\prime_numbers\obj\Debug\prime_number.exe
+C:\Users\user\source\repos\C#\prime_numbers\obj\Debug\prime_number.pdb
+C:\Users\user\source\repos\C#\prime_numbers\obj\Debug\prime_number.exe.config
